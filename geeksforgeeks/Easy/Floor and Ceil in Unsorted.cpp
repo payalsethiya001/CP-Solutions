@@ -11,9 +11,11 @@ class Solution {
                 if(ceil==-1){
                     ceil = arr[i];
                 }
+                
                 if(ceil>arr[i]){
                     ceil=arr[i];
                 }
+                
                 
             }
         }
