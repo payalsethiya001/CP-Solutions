@@ -3,7 +3,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 24**
+**Total solved: 25**
 
 ## Codeforces
 
@@ -20,12 +20,13 @@ Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficu
 
 Solutions organized by primary topic folder.
 
-**Solved: 4**
+**Solved: 5**
 
 | Topic | Solved |
 | --- | --- |
 | [binary-search](./leetcode/binary-search) | 1 |
 | [math](./leetcode/math) | 1 |
+| [stack](./leetcode/stack) | 1 |
 | [two-pointers](./leetcode/two-pointers) | 2 |
 
 
